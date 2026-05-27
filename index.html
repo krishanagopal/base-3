@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nimbus 75 | The Cloud-Soft Mechanical Keyboard</title>
+  <meta name="description" content="Explore the ultimate acoustics and buttery-smooth typing of Nimbus 75. Scroll to view the exploded mechanical assembly and experience our virtual switch sound tester.">
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+
+  <!-- Premium Preloader Loader -->
+  <div id="preloader">
+    <div class="loader-content">
+      <div class="loader-title">Nimbus 75</div>
+      <div class="loader-subtitle">Cloud-Soft Typing</div>
+      <div class="loader-bar-container">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <div class="loader-text" id="loader-text">Preloading assets... 0%</div>
+    </div>
+  </div>
+
+  <!-- Background Ambient Glow effects -->
+  <div class="ambient-glow-1"></div>
+  <div class="ambient-glow-2"></div>
+
+  <!-- Main Luxury Header -->
+  <header>
+    <a href="#" class="logo">Nimbus<span>75</span></a>
+    <nav>
+      <a href="#hero" class="active">Design</a>
+      <a href="#switches">Switches</a>
+      <a href="#gaskets">Gaskets</a>
+      <a href="#specs">Specs</a>
+      <a href="#preorder" class="nav-cta">Reserve Now</a>
+    </nav>
+  </header>
+
+  <!-- Pinned Interactive HTML5 Canvas Renderer -->
+  <div class="canvas-viewport">
+    <canvas id="keyboard-canvas"></canvas>
+  </div>
+
+  <!-- Scroll-triggered Content Overlay Runway -->
+  <div class="scroll-container" id="scroll-runway">
+    
+    <!-- Hero / Intro -->
+    <section class="scroll-section" id="sec-hero">
+      <div class="section-content hero-content active" id="content-hero">
+        <span class="tagline">Introducing The Nimbus 75</span>
+        <h1 class="hero-title">Floating on<span>Comfort.</span></h1>
+        <p class="section-desc">An acoustic masterpiece meticulously engineered with a custom gasket mount and an air-cushioned tactile feel. Scroll to disassemble the dream.</p>
+        <div class="scroll-indicator">
+          <span>Scroll to Explode</span>
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keycaps Showcase -->
+    <section class="scroll-section right-aligned" id="sec-keycaps">
+      <div class="section-content" id="content-keycaps">
+        <span class="tagline">Sculpted to Perfection</span>
+        <h2 class="section-title">Double-Shot<span>PBT Keycaps</span></h2>
+        <p class="section-desc">Highly durable, textured keycaps molded with thick PBT plastic walls. Features a customized retro-modern yellow and cream aesthetic that won't fade, shine, or erode over years of use.</p>
+      </div>
+    </section>
+
+    <!-- Switches Showcase -->
+    <section class="scroll-section" id="sec-switches">
+      <div class="section-content" id="content-switches">
+        <span class="tagline">Actuation meets Acoustics</span>
+        <h2 class="section-title">Pre-Lubed<span>Linear Switches</span></h2>
+        <p class="section-desc">Custom-lubricated gold/yellow linear switches. Rated for 80 million keystrokes with 45g actuation force. Engineered to glide smoothly like butter, bottoming out with a rich, organic thock.</p>
+      </div>
+    </section>
+
+    <!-- Gaskets Showcase -->
+    <section class="scroll-section right-aligned" id="sec-gaskets">
+      <div class="section-content" id="content-gaskets">
+        <span class="tagline">Suspended Architecture</span>
+        <h2 class="section-title">Floating Gasket<span>Dampeners</span></h2>
+        <p class="section-desc">The FR4 fiberglass plate features precise relief flex cuts, suspended on elastic silicone gaskets. This eliminates stiff impact feedback, reducing finger fatigue during long coding sessions.</p>
+      </div>
+    </section>
+
+    <!-- Internals Showcase -->
+    <section class="scroll-section center-aligned" id="sec-internals">
+      <div class="section-content" id="content-internals">
+        <span class="tagline">Exploded Engineering</span>
+        <h2 class="section-title">Acoustic Sandwich<span>Layers</span></h2>
+        <p class="section-desc">Six isolation layers, including customized Poron plate foam, IXPE switch pads, and silicone bottom pads. A symphony of materials calibrated to trap high-frequency metallic pings.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Bottom Detailed Interactive Specs & Audio Switch Tester -->
+  <section class="specs-section" id="specs">
+    <div class="specs-container">
+      
+      <div class="specs-header">
+        <span class="tagline">Tactile Acoustics</span>
+        <h2 class="section-title">Interactive Switch Tester</h2>
+        <p class="section-desc" style="max-width: 600px; margin: 0 auto;">Click or press the virtual key switch below to trigger our high-fidelity mechanical keyboard sound profiles synthesized in real-time.</p>
+      </div>
+
+      <div class="specs-grid">
+        
+        <!-- Virtual Key Switch Tester -->
+        <div class="switch-tester-card">
+          <h3 class="switch-tester-title">NIMBUS Custom Switch</h3>
+          <p class="switch-tester-subtitle">Select acoustic profile & click to type</p>
+          
+          <div class="sound-toggles">
+            <button class="sound-toggle-btn active" data-sound="thock">Thocky</button>
+            <button class="sound-toggle-btn" data-sound="clack">Clacky</button>
+            <button class="sound-toggle-btn" data-sound="creamy">Creamy</button>
+          </div>
+
+          <div class="switch-visual-wrapper">
+            <div class="key-switch-3d" id="virtual-switch">
+              <div class="switch-housing"></div>
+              <div class="switch-stem">N</div>
+            </div>
+          </div>
+
+          <div class="switch-tester-tip">
+            Press <kbd>Space</kbd> or <kbd>N</kbd> on your physical keyboard to trigger
+          </div>
+        </div>
+
+        <!-- Spec Details list -->
+        <div class="specs-detail-side">
+          
+          <div class="spec-item-card">
+            <div class="spec-icon-box">🎙️</div>
+            <div class="spec-card-content">
+              <h3>Custom Acoustic Signature</h3>
+              <p>Calibrated using 5 distinct sound-absorbing sheets to block hollow feedback. Experience typing that is quiet enough for office spaces yet incredibly thocky and satisfying for enthusiasts.</p>
+            </div>
+          </div>
+
+          <div class="spec-item-card">
+            <div class="spec-icon-box">⚡</div>
+            <div class="spec-card-content">
+              <h3>Hot-Swappable 5-Pin Sockets</h3>
+              <p>Customize without solder. Compatible with virtually all 3-pin and 5-pin MX mechanical switches (Cherry, Gateron, Kailh, etc.). Swap out your layout in under 15 minutes.</p>
+            </div>
+          </div>
+
+          <div class="spec-item-card">
+            <div class="spec-icon-box">📶</div>
+            <div class="spec-card-content">
+              <h3>Triple-Mode Wireless</h3>
+              <p>Seamless multitasking. Toggle on-the-fly between hyper-fast 2.4Ghz wireless (1ms latency), Bluetooth 5.1 (up to 3 paired devices), and wired USB-C mode.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Detailed Specifications Grid -->
+      <div class="tech-table-container">
+        <h3 class="tech-table-title">Technical Specifications</h3>
+        <div class="tech-grid">
+          
+          <div class="tech-cell">
+            <div class="tech-cell-label">Form Factor</div>
+            <div class="tech-cell-val">75% Compact Layout (82 Keys + 1 Rotary Dial)</div>
+          </div>
+
+          <div class="tech-cell">
+            <div class="tech-cell-label">Chassis Material</div>
+            <div class="tech-cell-val">CNC Milled Anodized Aluminum</div>
+          </div>
+
+          <div class="tech-cell">
+            <div class="tech-cell-label">Mounting Style</div>
+            <div class="tech-cell-val">Suspended Gasket Mount</div>
+          </div>
+
+          <div class="tech-cell">
+            <div class="tech-cell-label">Switch Options</div>
+            <div class="tech-cell-val">NIMBUS Custom Linear (45g, Pre-lubed)</div>
+          </div>
+
+          <div class="tech-cell">
+            <div class="tech-cell-label">Stabilizers</div>
+            <div class="tech-cell-val">Screw-In PCB Mounted (Lubed & Tuned)</div>
+          </div>
+
+          <div class="tech-cell">
+            <div class="tech-cell-label">Keycap Profile</div>
+            <div class="tech-cell-val">Cherry Profile Double-Shot PBT</div>
+          </div>
+
+          <div class="tech-cell">
+            <div class="tech-cell-label">Battery Capacity</div>
+            <div class="tech-cell-val">4000mAh Rechargeable Lithium-Polymer</div>
+          </div>
+
+          <div class="tech-cell">
+            <div class="tech-cell-label">Connectivity</div>
+            <div class="tech-cell-val">USB-C / 2.4GHz / Bluetooth 5.1</div>
+          </div>
+
+          <div class="tech-cell">
+            <div class="tech-cell-label">Software</div>
+            <div class="tech-cell-val">QMK / VIA / Open-source Web Configurator</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Checkout/Pre-Order CTA Section -->
+  <section class="order-section" id="preorder">
+    <div class="order-card">
+      
+      <div class="order-info">
+        <span class="tagline">Premium Drop</span>
+        <h2>Reserve Your Nimbus 75</h2>
+        <div class="order-price">$189.00 <span>$229.00</span></div>
+        <p class="section-desc" style="margin-bottom: 2rem;">Includes Nimbus 75 barebone, pre-lubed custom switches, Retro-Amber keycaps, USB-C coiled cable, premium keycap/switch puller, and three custom extra switches.</p>
+        <ul class="order-features-list">
+          <li>Ships globally within 5 business days</li>
+          <li>1-Year limited manufacturer warranty</li>
+          <li>30-Day satisfaction return policy</li>
+        </ul>
+      </div>
+
+      <div class="order-form-side">
+        <div class="color-picker-label">Select Color Edition</div>
+        <div class="color-picker-group">
+          <div class="color-dot active" data-color="sunset-orange" title="Sunset Orange" id="col-orange"></div>
+          <div class="color-dot" data-color="cloud-white" title="Nimbus White" id="col-white"></div>
+          <div class="color-dot" data-color="carbon-black" title="Carbon Black" id="col-black"></div>
+        </div>
+
+        <button class="order-btn" id="preorder-btn">Secure Pre-Order</button>
+        <div class="order-shipping-note">Estimated batch dispatch: Next Monday</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div>© 2026 Nimbus Keyboards. Meticulously handcrafted.</div>
+    <div class="footer-links">
+      <a href="#">Acoustic Reports</a>
+      <a href="#">Support</a>
+      <a href="#">GitHub VIA</a>
+    </div>
+  </footer>
+
+  <!-- Entry Script -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
